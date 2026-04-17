@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+last-launch.log
+.DS_Store
+

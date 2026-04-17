@@ -1,0 +1,5 @@
+interface:
+  display_name: "Claude Session Resume"
+  short_description: "Resume a Claude Code session after reset"
+  default_prompt: "Use $claude-session-resume to schedule reopening a specific Claude Code session after a rate-limit reset."
+
